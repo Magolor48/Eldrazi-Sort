@@ -69,3 +69,6 @@ A: partners, scrying, music, themes, better UI, local saves, tapping, moving car
 
 Q: what will be in the next version
 A: at bare minimum: scrying, moving cards to your hand, and partners. Everything else is a goal for later.
+
+Q: Where are the images?
+A: This was originally meant to go in tandem with google slides decks. Probably will never have a card index or anything like that. Technically because of this you can use it for uno or something.
